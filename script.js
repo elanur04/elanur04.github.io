@@ -6,38 +6,39 @@
   document.documentElement.classList.add('js');
   const tr = Object.fromEntries($$('[data-i18n]').map(el => [el.dataset.i18n, el.innerHTML]));
   const en = {
-    geoInlineTitle: "What I contributed",
+    proofAPI:'APIs & data processing', proofCloud:'Containers to cloud', proofCloudProject:'Dry Cleaning Management System', proofML:'Model evaluation & inference', proofMLProject:'Student Depression Prediction', mlMetricLabel:'SVM · REPORTED ACCURACY', mlMetricNote:'Recorded notebook result: approximately 84% test accuracy. Preprocessing introduces data leakage risk, so reevaluation is needed; details are in the project notes.',
+    geoInlineTitle: 'My technical contribution',
     geoResultTitle: "The outcome",
-    geoInlineResult: "A full-stack research prototype for editing buildings and roads together, and exploring baseline, road-closure and new-connection scenarios.",
+    geoInlineResult: 'A platform for editing building and road layers together and comparing road-closure and new-connection scenarios.',
     geoInlineNote: "The project is in development. Its traffic model has not been calibrated against real traffic counts. The city artwork in this portfolio is an illustration inspired by the project.",
-    geoWork0: "Built a FastAPI REST service for instance-segmentation-based building detection in satellite imagery.",
-    geoWork1: "Processed detections with 2×2 tiling and IoU-based non-maximum suppression, converting masks into georeferenced GeoJSON polygons.",
-    geoWork2: "Combined OSM buildings and AI detections with a Shapely STRtree spatial index. Retrieved the road network via the Overpass API.",
-    geoWork3: "React and deck.gl interface; traffic scenarios using IDM vehicle following, Dijkstra routing and Web Workers.",
+    geoWork0: 'Built the FastAPI REST service for building segmentation in satellite imagery.',
+    geoWork1: 'Processed detections with 2×2 tiling and IoU-based NMS; converted masks into georeferenced GeoJSON polygons.',
+    geoWork2: 'Merged OSM buildings with AI detections using Shapely/STRtree; retrieved road networks through the Overpass API.',
+    geoWork3: 'Built the editing interface with React and deck.gl, and traffic scenarios with Web Workers, IDM and Dijkstra routing.',
     skip:'Skip to content', navProjects:'Projects', navAbout:'About', navExperience:'Experience', navContact:'Contact', navCV:'View my CV',
-    availability:'Open to internships & junior roles', hello:'Hi, I’m', hero1:'Elanur', hero2:'Beycan.', heroRole:'Computer engineering student.<br>Building with AI, data and backend technologies.', heroPersonal:'I learn by asking questions, experimenting and building. I’m looking for a team where I can take responsibility and grow in AI and data-focused backend development.',
-    heroDescription:'I’m a fourth-year Computer Engineering student at Bartın University. From processing data in Python to building APIs and deploying to the cloud, I enjoy turning ideas into working products.',
-    viewProjects:'Explore my work', viewCV:'View my CV', heroDegree:'Expected graduation: July 2027', location:'Istanbul, Türkiye',
+    availability:'Open to internships & junior roles', hello:'Hi, I’m', hero1:'Elanur', hero2:'Beycan.', heroRole:'Python Backend &amp; Applied AI', heroPersonal:'I enjoy turning model outputs into usable products. I’m looking for a team where I can learn and contribute in backend development and applied AI.',
+    heroDescription:'I’m a fourth-year Computer Engineering student at Bartın University. I build data-processing services with Python and FastAPI and integrate AI models into applications.',
+    viewProjects:'View selected projects', viewCV:'View my CV', heroDegree:'Expected graduation: July 2027', location:'Istanbul, Türkiye',
     digitalTwin:'DIGITAL TWIN', buildingDetection:'Building detection', fromData:'Data into models', artCaption:'A new way to understand a city.', artNote:'Interactive illustration inspired by GeoSim',
     focus:'MY FOCUS', focus1:'AI & data', focus2:'Backend development', focus3:'Cloud & DevOps', focus4:'Optimization',
-    projectsEyebrow:'FROM IDEA TO APPLICATION', projectsTitle:'Selected work.', projectsDescription:'Real problems, different technologies.<br>Something learned. Something built.',
+    projectsEyebrow:'CODE, CONTRIBUTIONS & OUTCOMES', projectsTitle:'Selected work.', projectsDescription:'From API development to model evaluation.<br>My contribution, approach and outcome in each project.',
     allProjects:'All projects', filterAI:'AI & data', filterCloud:'Backend & cloud', filterOptimization:'Optimization', graduationProject:'GRADUATION PROJECT', ongoing:'In development',
-    geoSubtitle:'From a map to a living digital twin.', geoDescription:'A full-stack platform combining satellite imagery and OpenStreetMap data to create editable urban models and traffic scenarios.',
-    myContribution:'MY CONTRIBUTION', geoContribution:'Building detection service, geospatial data processing and an interactive 3D interface.', projectDetails:'Explore project',
-    cloudCategory:'CLOUD & DEVOPS', cloudTitle:'From code to cloud.', cloudSubtitle:'Dry Cleaning Management System', cloudDescription:'I containerized a PHP/MySQL application with Docker and deployed it to Kubernetes. Built a GitHub Actions pipeline for automated deployment to GKE.',
-    qosCategory:'OPTIMIZATION · TEAM PROJECT', qosTitle:'Finding a better route.', qosSubtitle:'QoS Network Optimization', qosDescription:'Multi-objective routing on a 250-node network. I contributed Q-Learning and topology modeling, and coordinated our seven-member team.', genetic:'Genetic algorithm',
-    mlCategory:'DATA SCIENCE & MACHINE LEARNING', mlTitle:'The stories in data.', mlSubtitle:'Student Depression Prediction', mlDescription:'Exploratory analysis, preprocessing and model comparison on nearly 28,000 records. An SVM with 84% test accuracy, served through a Streamlit interface.',
-    packingCategory:'ALGORITHMS & VISUALIZATION', packingTitle:'Making room for more.', packingSubtitle:'3D Bin Packing · PackOptima', packingDescription:'An interactive application comparing genetic and whale optimization algorithms on the same packing problem, with 3D visualizations of the results.',
+    geoSubtitle:'AI-assisted geospatial digital twin', geoDescription:'A research prototype that turns satellite imagery and OpenStreetMap data into editable urban models and traffic scenarios.',
+    myContribution:'MY CONTRIBUTION', geoContribution:'Building detection service, geospatial data processing and an interactive 3D interface.', projectDetails:'View contributions & results',
+    cloudCategory:'CLOUD & DEVOPS', cloudTitle:'Kubernetes & CI/CD', cloudSubtitle:'Dry Cleaning Management System', cloudDescription:'I containerized a PHP/MySQL application with Docker and deployed it to Kubernetes. Built a GitHub Actions pipeline for automated deployment to GKE.',
+    qosCategory:'OPTIMIZATION · TEAM PROJECT', qosTitle:'QoS Network Optimization', qosSubtitle:'Q-Learning · Seven-member team project', qosDescription:'Multi-objective routing on a 250-node network. I contributed Q-Learning and topology modeling, and coordinated our seven-member team.', genetic:'Genetic algorithm',
+    mlCategory:'DATA SCIENCE & MACHINE LEARNING', mlTitle:'Student Depression Prediction', mlSubtitle:'Data analysis, classification and model inference', mlDescription:'Analyzed and preprocessed 27,901 records and compared four classification models. Made SVM inference available through a Streamlit interface.',
+    packingCategory:'ALGORITHMS & VISUALIZATION', packingTitle:'3D Bin Packing', packingSubtitle:'PackOptima · Algorithm comparison', packingDescription:'An interactive application comparing genetic and whale optimization algorithms on the same packing problem, with 3D visualizations of the results.',
     moreProjects:'More mobile, web and embedded projects on GitHub.', allRepos:'Browse all repositories',
     aboutEyebrow:'A LITTLE ABOUT ME', aboutTitle1:'Curiosity comes first.', aboutTitle2:'I learn by building.', aboutRole:'Computer Engineering Student',
     aboutLead:'Seeing a model’s output is exciting. Turning it into something people can actually use is just as rewarding.',
     aboutText:'I’m a fourth-year Computer Engineering student at Bartın University. I enjoy working across a project’s layers, from processing data in Python to building APIs and deploying to the cloud. I’m looking for a team where I can learn, contribute and take responsibility in AI and data-focused backend development.',
     educationLabel:'Education', educationFact:'Bartın University · Computer Engineering', graduationLabel:'Expected graduation', graduationFact:'July 2027', languageLabel:'Languages', languageFact:'Turkish (native) · English (B1)', downloadCV:'Download CV (PDF, Turkish)',
-    experienceEyebrow:'ALWAYS LEARNING', experienceTitle:'Experience & journey.', experienceDescription:'Professional experience, technical learning<br>and the lessons of building together.',
+    experienceEyebrow:'EXPERIENCE & EDUCATION', experienceTitle:'Experience & education.', experienceDescription:'Professional experience, technical learning<br>and the lessons of building together.',
     geoDate:'Aug 2026 — Present', geoExperience:'Developing an AI-assisted geospatial digital twin and traffic simulation platform.', beranetDate:'Jul — Sep 2024', internship:'INTERNSHIP · ISTANBUL', beranetTitle:'Web Developer Intern', beranetDescription:'Built and updated web pages using HTML, CSS and PHP based on client requirements. Used Git for version control.', bachelor:'BACHELOR’S · EXPECTED GRADUATION 2027', university:'Bartın University', degree:'Computer Engineering',
     learningTitle:'Beyond the classroom.', academy:'Machine Learning Training', academyDate:'Nov 2024 — Jun 2025', cyber:'Cybersecurity certificate program', club:'AI & Data Science Club', clubRole:'Management team member · ML instructor', volunteer:'Event volunteer',
-    skillsEyebrow:'MY TOOLKIT', skillsTitle:'The right tool for the problem.', skillCode:'Software & backend', skillData:'Data & machine learning', skillGeo:'Geospatial & visualization', skillCloud:'Cloud & development tools',
-    contactEyebrow:'WHAT’S NEXT', contactTitle1:'Good things start', contactTitle2:'with a hello.', contactDescription:'I’d love to connect about internship or junior opportunities in AI, data and backend development.', sendEmail:'Send an email', copyEmail:'Copy address', cvPDF:'CV (PDF, Turkish)', contactLocation:'Istanbul, Türkiye · Ready to learn and build.', backTop:'Back to top'
+    skillsEyebrow:'MY TOOLKIT', skillsTitle:'Technologies I use in my projects.', skillCode:'Python & backend', skillData:'Data & machine learning', skillGeo:'Geospatial & visualization', skillCloud:'Cloud & development tools',
+    contactEyebrow:'WHAT’S NEXT', contactTitle1:'Good things start', contactTitle2:'with a hello.', contactDescription:'Get in touch about internship or junior roles in Python/backend development and applied AI.', sendEmail:'Send an email', copyEmail:'Copy address', cvPDF:'CV (PDF, Turkish)', contactLocation:'Istanbul, Türkiye · Ready to learn and build.', backTop:'Back to top'
   };
   const details = {
     geosim: {
@@ -92,7 +93,7 @@
     $('.dialog-close').setAttribute('aria-label',next==='tr'?'Pencereyi kapat':'Close dialog');
     $('#city').setAttribute('aria-label',next==='tr'?'GeoSim’den esinlenen izometrik şehir illüstrasyonu: bina katmanları, yol ağı ve hareketli trafik.':'Isometric city illustration inspired by GeoSim: building layers, roads and animated traffic.');
     $('#copy-status').textContent='';
-    document.title=next==='tr'?'Elanur Beycan — Yapay Zekâ, Veri & Yazılım':'Elanur Beycan — AI, Data & Software';
+    document.title=next==='tr'?'Elanur Beycan — Python Backend & Uygulamalı Yapay Zekâ':'Elanur Beycan — Python Backend & Applied AI';
     setMenu(false); updateMotionLabel(); updateFilterStatus();
     if(selectedProject) renderDetail(selectedProject);
     try { localStorage.setItem('portfolio-language',next); } catch { /* Storage is optional. */ }
@@ -115,6 +116,9 @@
   $$('.filter').forEach(button=>button.addEventListener('click',()=>{
     $$('.filter').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});
     $$('.project-card').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&!card.dataset.category.split(' ').includes(button.dataset.filter);}); updateFilterStatus();
+  }));
+  $$('.evidence-grid a').forEach(link=>link.addEventListener('click',()=>{
+    if($(link.hash)?.hidden) $('.filter[data-filter="all"]').click();
   }));
   $$('[data-project]').forEach(button=>button.addEventListener('click',()=>{
     selectedProject=button.dataset.project; renderDetail(selectedProject); dialog.showModal(); dialog.scrollTop=0; document.body.classList.add('dialog-open');
