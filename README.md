@@ -23,7 +23,7 @@ Bu klasörde `python -m http.server 8080` komutunu çalıştırın ve `http://lo
 - Türkçe ana içerik: `index.html`.
 - İngilizce çeviriler ve iki dilde proje ayrıntıları: `script.js` içindeki `en` ve `details` nesneleri.
 - Tasarım ve responsive kurallar: `style.css`.
-- CV: `Elanur_Beycan_CV.pdf` (25 Kasım 2026 düzenlemesinde sağlanan CV44 dosyasının aynısı).
+- CV: `Elanur_Beycan_CV.pdf` (26 Aralık 2026 sürümü, İngilizce).
 - Paylaşım görseli: `assets/social-preview.png`.
 
 Şehir, ağ, bulut ve yerleştirme görselleri projeleri anlatmak için hazırlanmış illüstrasyonlardır; uygulama ekran görüntüsü veya canlı proje verisi değildir. Makine öğrenmesi metrikleri proje deposundaki notebook sonuçlarına dayanır. Google Fonts erişilemezse sistem fontlarına geçilir.
