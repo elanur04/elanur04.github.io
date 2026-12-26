@@ -107,3 +107,10 @@ html{scroll-padding-top:88px}.container{width:calc(100% - 40px)}.site-header{hei
 .chart-stat small{max-width:150px;line-height:1.5}
 @media(max-width:900px){.evidence-grid{gap:18px}.evidence-grid a{padding-inline:12px}.hero .hero-role{font-size:1.0625rem}}
 @media(max-width:680px){.evidence-grid{grid-template-columns:1fr;gap:20px;padding-block:25px}.evidence-grid a{padding-inline:16px}.hero .hero-role{font-size:1.1875rem}.hero-footnote{font-size:.875rem}.hero .hero-personal{font-size:1.0625rem}}
+
+/* Parla: full-width project card. */
+.project-card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.wide .project-content{min-width:0}
+.wide .project-visual{height:auto;min-height:370px;border-bottom:0;border-right:1px solid #dde1d3}
+.parla-visual{background:#e9ede2}.parla-art{position:absolute;width:88%;height:74%;left:6%;top:13%}
+@media(max-width:680px){.project-card.wide{grid-template-columns:minmax(0,1fr)}.wide .project-visual{min-height:300px;border-right:0;border-bottom:1px solid #dde1d3}}
