@@ -90,6 +90,7 @@
     language=next; document.documentElement.lang=next;
     const dictionary=next==='en'?en:tr;
     $$('[data-i18n]').forEach(el=>{ el.innerHTML=dictionary[el.dataset.i18n] ?? tr[el.dataset.i18n]; });
+    $$('a[href^="Elanur_Beycan_CV"]').forEach(a=>{a.href=next==='en'?'Elanur_Beycan_CV.pdf':'Elanur_Beycan_CV_TR.pdf';});
     $('.lang-tr').classList.toggle('active',next==='tr'); $('.lang-en').classList.toggle('active',next==='en');
     $('#language').setAttribute('aria-label',next==='tr'?'Switch to English':'Türkçeye geç');
     $('#navigation').setAttribute('aria-label',next==='tr'?'Ana menü':'Main navigation');

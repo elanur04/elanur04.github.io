@@ -8,7 +8,7 @@ CV ve proje depoları temel alınarak hazırlanmış Türkçe / İngilizce kişi
 
 - GeoSim’den esinlenen özgün Canvas şehir illüstrasyonu; duraklatma, azaltılmış hareket tercihi ve ekran dışında animasyonu durdurma.
 - Altı seçili proje, alan filtreleri ve katkı / sonuç / sınırları açıklayan proje pencereleri.
-- Türkçe / İngilizce dil seçimi; seçim tarayıcıda saklanır. İndirilebilir CV İngilizcedir.
+- Türkçe / İngilizce dil seçimi; seçim tarayıcıda saklanır. CV bağlantıları seçili dildeki PDF’i açar.
 - Eğitim, staj, sertifikalar, topluluk çalışmaları ve teknik beceriler.
 - E-posta, adres kopyalama, LinkedIn, GitHub ve CV bağlantıları.
 - Mobil menü, klavye erişimi, native dialog odak yönetimi ve JavaScript olmadan okunabilir ana içerik.
@@ -23,7 +23,7 @@ Bu klasörde `python -m http.server 8080` komutunu çalıştırın ve `http://lo
 - Türkçe ana içerik: `index.html`.
 - İngilizce çeviriler ve iki dilde proje ayrıntıları: `script.js` içindeki `en` ve `details` nesneleri.
 - Tasarım ve responsive kurallar: `style.css`.
-- CV: `Elanur_Beycan_CV.pdf` (26 Aralık 2026 sürümü, İngilizce).
+- CV: `Elanur_Beycan_CV_TR.pdf` (Türkçe) ve `Elanur_Beycan_CV.pdf` (İngilizce), 26 Aralık 2026 sürümleri.
 - Paylaşım görseli: `assets/social-preview.png`.
 
 Şehir, ağ, bulut, telefon ve yerleştirme görselleri projeleri anlatmak için hazırlanmış illüstrasyonlardır; uygulama ekran görüntüsü veya canlı proje verisi değildir. Makine öğrenmesi metrikleri proje deposundaki notebook sonuçlarına dayanır. Google Fonts erişilemezse sistem fontlarına geçilir.
